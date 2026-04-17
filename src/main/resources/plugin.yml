@@ -1,0 +1,56 @@
+name: V-ClickBlockCommand
+version: '${project.version}'
+main: com.vplugin.clickblockcommand.VClickBlockCommand
+api-version: '1.21'
+description: Assign commands to blocks — run them when players click!
+author: VPlugin
+website: https://github.com/vplugin/V-ClickBlockCommand
+
+commands:
+  ClickBlockCommand:
+    description: Main command for V-ClickBlockCommand plugin
+    usage: /ClickBlockCommand <create|addcmd|removecmd|delete|list|info|reload>
+    aliases:
+      - cbc
+      - clickblock
+
+permissions:
+  vcbc.*:
+    description: Grants all V-ClickBlockCommand permissions
+    default: op
+    children:
+      vcbc.create: true
+      vcbc.addcmd: true
+      vcbc.removecmd: true
+      vcbc.delete: true
+      vcbc.list: true
+      vcbc.info: true
+      vcbc.reload: true
+
+  vcbc.create:
+    description: Allows creating a block command
+    default: op
+
+  vcbc.addcmd:
+    description: Allows adding commands to a block
+    default: op
+
+  vcbc.removecmd:
+    description: Allows removing commands from a block
+    default: op
+
+  vcbc.delete:
+    description: Allows deleting a block command
+    default: op
+
+  vcbc.list:
+    description: Allows listing all block commands
+    default: op
+
+  vcbc.info:
+    description: Allows viewing block command details
+    default: op
+
+  vcbc.reload:
+    description: Allows reloading the plugin
+    default: op

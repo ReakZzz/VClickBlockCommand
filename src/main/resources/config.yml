@@ -1,0 +1,36 @@
+# ============================================================
+#  V-ClickBlockCommand - Configuration
+# ============================================================
+
+# Cooldown (in seconds) between block clicks per player.
+# Set to 0 to disable cooldown entirely.
+cooldown: 3
+
+# The action required to trigger block commands.
+# Options: RIGHT_CLICK, LEFT_CLICK, BOTH
+trigger-action: BOTH
+
+# Whether to cancel the block interaction event when a
+# block command is triggered (prevents opening chests etc.).
+cancel-interaction: true
+
+# Show action bar message on cooldown instead of chat message.
+cooldown-actionbar: true
+
+# Message prefix shown in all plugin messages.
+prefix: "&6[V-CBC] &r"
+
+# Messages (supports & color codes and {player}, {block}, {remaining} placeholders)
+messages:
+  block-created: "&aBlock command &e{name} &acreated at {location}!"
+  block-deleted: "&aBlock command &e{name} &ahas been deleted!"
+  block-not-found: "&cBlock command &e{name} &cdoes not exist!"
+  cmd-added: "&aAdded &e{type} &acommand (ID: &2{id}&a) to block &e{name}&a!"
+  cmd-removed: "&aRemoved command ID &e{id} &afrom block &e{name}&a!"
+  cmd-all-removed: "&aRemoved all commands from block &e{name}&a!"
+  cmd-not-found: "&cCommand ID &e{id} &cnot found in block &e{name}&c!"
+  cooldown-chat: "&cPlease wait &e{remaining}s &cbefore clicking this block again!"
+  cooldown-actionbar: "&cCooldown: &e{remaining}s"
+  click-to-register: "&aPlease &eright-click or left-click &aa block to register &e{name}&a!"
+  no-permission: "&cYou don't have permission to do that!"
+  plugin-reloaded: "&aPlugin reloaded successfully!"
